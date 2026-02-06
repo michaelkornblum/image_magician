@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+  imagewiz:
+    build: .
+    ports:
+      - "4000:4000"
+    volumes:
+      - ./server/uploads:/app/server/uploads
+      - ./server/processed:/app/server/processed
+      - ./server/data:/app/server/data
